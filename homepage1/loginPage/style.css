@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+  }
+  
+  html {
+    font-size: 72.5%;
+
+  }
+  body{
+    height: 100vh;
+    width: 100vw;
+    background: linear-gradient(rgba(31, 7, 7, 0.7), rgba(0, 0, 0, 0.7)),
+    url('./images/bg-3D.webp') center no-repeat; 
+  }
+  
+  .container {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(31, 7, 7, 0.7), rgba(0, 0, 0, 0.7)),
+      url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/3c81bf4c-53df-47dd-bd2d-0015c90567ba/dh4d8an-deff7bb9-3e8e-48cd-ad1c-c6b979fd4df2.jpg/v1/fit/w_828,h_552,q_70,strp/gorgeous_modern_garden_wallpaper_hd_3d_by_xrebelyellx_dh4d8an-414w-2x.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzNjODFiZjRjLTUzZGYtNDdkZC1iZDJkLTAwMTVjOTA1NjdiYVwvZGg0ZDhhbi1kZWZmN2JiOS0zZThlLTQ4Y2QtYWQxYy1jNmI5NzlmZDRkZjIuanBnIiwiaGVpZ2h0IjoiPD04NTQiLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS53YXRlcm1hcmsiXSwid21rIjp7InBhdGgiOiJcL3dtXC8zYzgxYmY0Yy01M2RmLTQ3ZGQtYmQyZC0wMDE1YzkwNTY3YmFcL3hyZWJlbHllbGx4LTQucG5nIiwib3BhY2l0eSI6OTUsInByb3BvcnRpb25zIjowLjQ1LCJncmF2aXR5IjoiY2VudGVyIn19.wnZACCS8NIU9LLfcgxGzMedZwBLt1DlvBJRRNvp9vBs') center no-repeat;
+    background-size: cover;
+    perspective: 100rem;
+  }
+  
+  .forms-wrapper {
+    transform-style: preserve-3d;
+    position: absolute;
+    top: calc(50% - 17.5rem);
+    left: calc(50% - 25rem);
+    transform: rotateY(10deg);
+    transition: transform 0.5s, left 0.5s;
+  }
+  
+  .forms-wrapper.change {
+    transform: rotateY(70deg);
+    left: calc(50% + 25rem);
+  }
+  
+  .forms-wrapper form {
+    width: 50rem;
+    height: 35rem;
+    background-color: rgba(31, 7, 7, 0.282);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0.1rem 0.1rem 0.1rem #ccc inset, -0.1rem -0.1rem 0.1rem #ccc inset;
+    position: absolute;
+    border-radius: 2rem;
+  }
+  
+  .signup-form {
+    transform: rotateY(270deg) translateZ(25rem) translateX(-25rem);
+  }
+  
+    form a {
+    position: absolute;
+    top: 2rem;
+    background-color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: rgba(40, 114, 108);
+    letter-spacing: 0.2rem;
+  }
+  
+  .signup-btn {
+    left: 2rem;
+    padding: 0.5rem 1rem 0.5rem 3rem;
+    border-radius: 2rem;
+    transition: background-color 0.3s;
+  }
+  
+  .signup-btn:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+  }
+  
+  .signin-btn {
+    right: 2rem;
+    padding: 0.5rem 3rem 0.5rem 1rem;
+    border-radius: 2rem;
+    transition: background-color 0.3s;
+  }
+  
+  .signin-btn:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+  }
+  
+  form h2 {
+    font-size: 2.3rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2rem;
+    color: #fff;
+  }
+  
+  .inputs-wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .inputs-wrapper input {
+    width: 25rem;
+    height: 3rem;
+    padding: 0.5rem 1rem;
+    margin: 0.5rem 0;
+    background-color: transparent;
+    border: 0.1rem solid #fff;
+    border-radius: 5rem;
+    color: #fff;
+    letter-spacing: 0.1rem;
+    outline: none;
+  }
+  
+  .inputs-wrapper input::placeholder {
+    color: #fff;
+    font-weight: 300;
+  }
+  
+  .inputs-wrapper input[type="submit"] {
+    background-color: #fff;
+    color: rgba(40, 114, 108);
+    font-weight: 900;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .inputs-wrapper input[type="submit"]:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+  }
+
+ @media (max-width: 768px) {
+   
+  .forms-wrapper {
+    width: 17%;
+    height: 100%;
+ 
+  }
+  
+  .forms-wrapper form {
+    width: 30rem;
+    height: 35rem;
+   margin-left: 75px;
+  }
+  }
